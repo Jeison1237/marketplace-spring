@@ -1,12 +1,12 @@
 -- Users (passwords are BCrypt encoded: 'password123')
 INSERT INTO users (username, email, password, first_name, last_name, phone, address, role, active, created_at, updated_at)
 VALUES
-('admin', 'admin@marketplace.com', '$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBpwTTyPGu6cAi', 'Admin', 'Sistema', '555-0001', 'Av. Principal 100', 'ADMIN', true, NOW(), NOW()),
-('vendedor1', 'vendedor1@marketplace.com', '$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBpwTTyPGu6cAi', 'Carlos', 'García', '555-0002', 'Calle Comercio 45', 'SELLER', true, NOW(), NOW()),
-('vendedor2', 'vendedor2@marketplace.com', '$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBpwTTyPGu6cAi', 'María', 'López', '555-0003', 'Boulevard Industria 78', 'SELLER', true, NOW(), NOW()),
-('vendedor3', 'vendedor3@marketplace.com', '$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBpwTTyPGu6cAi', 'Ana', 'Martínez', '555-0004', 'Paseo del Sol 22', 'SELLER', true, NOW(), NOW()),
-('comprador1', 'comprador1@marketplace.com', '$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBpwTTyPGu6cAi', 'Juan', 'Pérez', '555-0005', 'Calle Flores 33', 'BUYER', true, NOW(), NOW()),
-('comprador2', 'comprador2@marketplace.com', '$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBpwTTyPGu6cAi', 'Laura', 'Torres', '555-0006', 'Av. Libertad 56', 'BUYER', true, NOW(), NOW());
+('admin', 'admin@e-poli.com', '$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBpwTTyPGu6cAi', 'Admin', 'Sistema', '555-0001', 'Av. Principal 100', 'ADMIN', true, NOW(), NOW()),
+('vendedor1', 'vendedor1@e-poli.com', '$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBpwTTyPGu6cAi', 'Carlos', 'García', '555-0002', 'Calle Comercio 45', 'SELLER', true, NOW(), NOW()),
+('vendedor2', 'vendedor2@e-poli.com', '$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBpwTTyPGu6cAi', 'María', 'López', '555-0003', 'Boulevard Industria 78', 'SELLER', true, NOW(), NOW()),
+('vendedor3', 'vendedor3@e-poli.com', '$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBpwTTyPGu6cAi', 'Ana', 'Martínez', '555-0004', 'Paseo del Sol 22', 'SELLER', true, NOW(), NOW()),
+('comprador1', 'comprador1@e-poli.com', '$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBpwTTyPGu6cAi', 'Juan', 'Pérez', '555-0005', 'Calle Flores 33', 'BUYER', true, NOW(), NOW()),
+('comprador2', 'comprador2@e-poli.com', '$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBpwTTyPGu6cAi', 'Laura', 'Torres', '555-0006', 'Av. Libertad 56', 'BUYER', true, NOW(), NOW());
 
 -- Sellers
 INSERT INTO sellers (user_id, store_name, description, logo_url, rating, total_sales, verified, active, created_at)
